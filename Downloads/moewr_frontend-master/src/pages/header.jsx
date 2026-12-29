@@ -25,8 +25,7 @@ export default function Header() {
   const projectLinks = [
     ["/EnergyProject", t("nav.energy")],
     ["/WaterProject", t("nav.water")],
-    ["/Dashboard", t("nav.Dashboard")],
-  ];
+      ];
 
   return (
     <header className="fixed inset-x-0 top-0 z-50 bg-[#2E8B57]">
