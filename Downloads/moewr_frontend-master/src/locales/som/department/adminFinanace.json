@@ -1,0 +1,114 @@
+{
+  "hero": {
+    "badge": "Waaxda Maamulka, Shaqaalaha iyo Maaliyadda",
+    "title": "Ku soo dhawoow Waaxda Maamulka, Shaqaalaha iyo Maaliyadda ee Wasaaradda Tamarta iyo Khayraadka Biyaha Jubbaland.",
+    "text": "Waaxda Maamulka, Shaqaalaha iyo Maaliyadda waa garab muhiim u ah Wasaaradda Tamarta iyo Khayraadka Biyaha. Waxay hubisaa in howlaha wasaaraddu u socdaan si hufan, wax-ku-ool ah, lana jaanqaadaya yoolalka istiraatiijiga ah, iyadoo maamusha maamulka guud, shaqaalaha, iyo maaliyadda."
+  },
+  "vision": {
+    "title": "Aragtideena",
+    "text": "In waaxdu noqoto hormuud bixiya adeegyo maamul, shaqaale iyo maaliyadeed oo hufan, kana taageera Wasaaradda Tamarta iyo Khayraadka Biyaha gaarista yoolalkeeda."
+  },
+  "mission": {
+    "title": "Hadafkeena",
+    "text": "In la bixiyo adeegyo tayo sare leh oo maamulka, shaqaalaha iyo maaliyadda ah, kuwaas oo Wasaaradda Tamarta iyo Khayraadka Biyaha u suurageliya inay si wanaagsan u shaqeyso una gaarto yoolalkeeda istiraatiijiga ah."
+  },
+  "mandates": {
+    "title": "Waajibaadka Waaxda",
+    "items": [
+      [
+        "Kormeerka Maamulka",
+        "Kormeeridda dhammaan howlaha maamulka ee wasaaradda si shaqo-maalmeedku si habsami leh ugu socdo."
+      ],
+      [
+        "Shaqaalaha",
+        "Maareynta qorista, tababarka, horumarinta shaqaalaha, iyo daryeelka shaqaalaha."
+      ],
+      [
+        "Maamulka Maaliyadda",
+        "Maareynta miisaaniyadda, xisaabaadka, warbixinnada maaliyadeed, iyo u hoggaansanaanta nidaamka."
+      ],
+      [
+        "Siyaasado iyo Habraacyo",
+        "Dejinta iyo hirgelinta siyaasado iyo habraacyo kor u qaada hufnaanta shaqada."
+      ],
+      [
+        "Maamul-wanaag iyo U Hoggaansanaan",
+        "Hubinta in la raaco xeerarka dowladda iyo siyaasadaha gudaha."
+      ]
+    ]
+  },
+  "tasks": {
+    "title": "Hawlaha Muhiimka ah ee Waaxda",
+    "items": [
+      [
+        "Hawlaha Maamulka",
+        "Maareynta saadka xafiiska, soo iibsiga, xarumaha shaqada, iyo kaydinta diiwaannada."
+      ],
+      [
+        "Maareynta Shaqaalaha",
+        "Kormeeridda qorista, xiriirka shaqaalaha, mushaharka, gunnooyinka, qiimeynta waxqabadka, iyo barnaamijyada tababarka."
+      ],
+      [
+        "Maamulka Maaliyadda",
+        "Diyaarinta miisaaniyadda, qorshaynta maaliyadda, xisaabaadka, hanti-dhowrka, iyo warbixinta maaliyadeed."
+      ],
+      [
+        "Horumarinta Siyaasadaha",
+        "Dejinta iyo cusboonaysiinta siyaasadaha maamulka, shaqaalaha, iyo maaliyadda."
+      ],
+      [
+        "U Hoggaansanaan iyo Maareynta Khatarta",
+        "Hubinta in la raaco shuruucda iyo xeerarka, maareynta khataraha, iyo hirgelinta kontaroollada gudaha."
+      ]
+    ]
+  },
+  "values": {
+    "title": "Qiyamka Waaxda",
+    "items": [
+      [
+        "Waaraansho",
+        "Ku dhaqanka habab deegaan ahaan iyo maaliyad ahaan waara."
+      ],
+      [
+        "Daacadnimo",
+        "Ilaalinta heerarka ugu sarreeya ee daacadnimo iyo anshax shaqo."
+      ],
+      [
+        "Hal-abuurnimo",
+        "Dhiirrigelinta fikir cusub iyo horumar joogto ah oo ku saabsan maamulka, shaqaalaha iyo maaliyadda."
+      ],
+      [
+        "Hufnaan",
+        "Hubinta furfurnaan iyo isgaarsiin cad si kalsooni loogu abuuro shaqaalaha iyo daneeyayaasha."
+      ],
+      [
+        "Iskaashi iyo Wax-ku-oolnimo",
+        "Hagaajinta habraacyada si loo kordhiyo wax-soo-saarka, loona yareeyo khasaaraha waqtiga iyo khayraadka."
+      ],
+      [
+        "Xirfadlenimo",
+        "Ilaalinta aqoon, karti, iyo dhaqan ixtiraam leh dhammaan howlaha."
+      ],
+      [
+        "Isla-xisaabtan",
+        "Qaadashada masuuliyadda go'aannada iyo hubinta in khayraadka si hufan loo isticmaalo."
+      ],
+      [
+        "Xog-dhawrid",
+        "Ilaalinta xogta xasaasiga ah iyo asturnaanta dadka iyo hay'adda."
+      ],
+      [
+        "Sinnaan",
+        "Hubinta cadaalad iyo sinaan shaqaalaha oo dhan, lana kobciyo jawi shaqo oo loo dhan yahay."
+      ]
+    ]
+  },
+  "leadership": {
+    "title": "Hoggaanka Waaxda",
+    "text": "Kooxda hoggaanku waxay hubisaa in istiraatiijiyadda, dhaqanka shaqada iyo u hoggaansanaantu la jaanqaadaan yoolalka Wasaaradda. Waxaan kobcinnaa jawi taageera horumarka shaqaalaha iyo heerka sare ee adeegga.",
+    "director": "Agaasime",
+    "directorRole": "Maamulka, Shaqaalaha iyo Maaliyadda",
+    "contacts": "Xiriir"
+  }
+}
+

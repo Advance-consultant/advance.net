@@ -1,0 +1,61 @@
+{
+  "hero": {
+    "title": "QORSHAYNTA IYO SIYAASADDA",
+    "alt": "Qorshaynta iyo Siyaasadda - Wasaaradda Tamarta iyo Biyaha Jubbaland"
+  },
+  "intro": {
+    "title": "Waaxda Qorshaynta iyo Siyaasadda",
+    "subtitle": "Ku soo dhawoow Waaxda Qorshaynta iyo Siyaasadda ee Wasaaradda Tamarta iyo Khayraadka Biyaha Jubbaland.",
+    "text": "Waaxda Qorshaynta iyo Siyaasaddu waa unug muhiim ah oo ka tirsan Wasaaradda Tamarta iyo Khayraadka Biyaha Jubbaland. Waxay masuul ka tahay qorshaynta istiraatiijiga ah, dejinta siyaasadaha, iyo isku-duwidda howlaha la xiriira tamarta iyo khayraadka biyaha. Waaxdu waxay hubisaa in dadaalladu la jaanqaadaan horumar waara, maareyn khayraad oo hufan, iyo kobac dhaqaale-bulsho."
+  },
+  "vision": {
+    "title": "Aragti",
+    "text": "In waaxdu noqoto hay'ad hormuud u ah dejinta siyaasado hal-abuur leh, waara oo loo dhan yahay, kuwaas oo si hufan loogu maareeyo tamarta iyo khayraadka biyaha Jubbaland."
+  },
+  "mission": {
+    "title": "Hadaf",
+    "text": "In la dejiyo lana hirgeliyo siyaasado iyo qorshayaal istiraatiiji ah oo ku dhisan caddeymo, kuwaas oo xoojiya isticmaalka waara ee tamarta iyo biyaha, kobciya dhaqaalaha, kana hagaajiya tayada nolosha dadka Jubbaland."
+  },
+  "mandates": {
+    "title": "Waajibaadka Waaxda",
+    "items": [
+      [
+        "Dejinta Siyaasadaha",
+        "Dejinta iyo kormeerka hirgelinta siyaasadaha la xiriira tamarta iyo khayraadka biyaha."
+      ],
+      [
+        "Isku-duwidda Qorshaynta",
+        "Isku-duwidda qorshaynta mashaariicda tamarta iyo biyaha ee gobolka."
+      ],
+      [
+        "U Hoggaansanaanta Xeerarka",
+        "Hubinta in la raaco xeerarka iyo heerarka dowladeed ee heer qaran iyo heer dowlad-goboleed."
+      ]
+    ]
+  },
+  "activities": {
+    "title": "Hawlaha Waaxda",
+    "items": [
+      "Samaynta cilmi-baaris iyo falanqayn taageerta dejinta siyaasadaha.",
+      "Qorista iyo dib-u-eegista siyaasadaha iyo xeerarka la xiriira maamulka tamarta iyo biyaha.",
+      "La shaqaynta waaxyaha iyo daneeyayaasha si loo hubiyo qorshayn isku xiran iyo siyaasad mideysan.",
+      "Qabanqaabinta aqoon-is-weydaarsiyo, siminaarro iyo tababaro lagu dhisayo awoodda.",
+      "Kormeerka iyo qiimeynta siyaasadaha jira iyo soo jeedinta hagaajin marka loo baahdo.",
+      "Diyaarinta qorshayaasha sanadlaha ah iyo kuwa muddada dheer ee Wasaaradda."
+    ]
+  },
+  "documents": {
+    "title": "Shuruucda iyo Siyaasadaha Wasaaradda",
+    "loading": "Waa la rarayaa...",
+    "empty": "Dukumentiyo lama helin.",
+    "failed": "Dukumentiyada lama soo rari karin.",
+    "category": "Qayb",
+    "updated": "La cusboonaysiiyay",
+    "view": "Fiiri",
+    "download": "Soo dejiso",
+    "fallback": "Dukumenti aan cinwaan lahayn",
+    "noDescription": "-"
+  }
+}
+
+
