@@ -32,8 +32,8 @@ export default function MoewrFooter() {
             <ul className="mt-4 space-y-3 text-sm">
               <FooterItem icon="clock"><span><span className="text-white">{t("footer.openingLabel")}</span> {t("footer.opening")}</span></FooterItem>
               {/* <FooterItem icon="phone"><span>{t("footer.phone")} 252 619993378</span></FooterItem> */}
-              <FooterItem icon="phone"><span>{t("footer.landline")} 03496941</span></FooterItem>
-              <FooterItem icon="mail"><span>{t("footer.email")} <a href="mailto:Info@moewr-jubalandstate.so" className="hover:text-[#0A1A3F] underline decoration-[#0A1A3F]/40">Info@moewr-jubalandstate.so</a></span></FooterItem>
+              {/* <FooterItem icon="phone"><span>{t("footer.landline")} 03496941</span></FooterItem>
+              <FooterItem icon="mail"><span>{t("footer.email")} <a href="mailto:Info@moewr-jubalandstate.so" className="hover:text-[#0A1A3F] underline decoration-[#0A1A3F]/40">Info@moewr-jubalandstate.so</a></span></FooterItem> */}
             </ul>
           </div>
         </div>
