@@ -25,6 +25,7 @@ export default function Header() {
   const projectLinks = [
     ["/EnergyProject", t("nav.energy")],
     ["/WaterProject", t("nav.water")],
+    ["/Dashboard", t("nav.Dashboard")],
   ];
 
   return (
